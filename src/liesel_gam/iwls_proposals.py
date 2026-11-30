@@ -887,8 +887,9 @@ class GaussianLocIWLSProposal(IWLSProposal):
     scale_name: str
     n: int
 
+    # Gaussian location derives its working weights from the named observation scale.
     @classmethod
-    def from_term(  # type: ignore[override]  # ty: ignore[invalid-method-override]
+    def from_term(  # type: ignore[override]  # ty: ignore[incompatible-method-override]
         cls,
         term: IWLSProposalInputTerm,
         *,
@@ -972,8 +973,9 @@ class GaussianScaleIWLSProposal(IWLSProposal):
     term_name: str
     n: int
 
+    # Gaussian scale fixes its own working weights, so the factory takes only the term.
     @classmethod
-    def from_term(  # type: ignore[override]  # ty: ignore[invalid-method-override]
+    def from_term(  # type: ignore[override]  # ty: ignore[incompatible-method-override]
         cls,
         term: IWLSProposalInputTerm,
     ) -> Self:

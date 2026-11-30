@@ -2944,7 +2944,7 @@ class MultivariateStrctInteractionTerm(MultivariateStrctTerm):
         )
 
     @classmethod
-    def f(  # type: ignore[override]  # ty: ignore[invalid-method-override]
+    def f(  # type: ignore[override]  # ty: ignore[incompatible-method-override]
         cls,
         *marginals: StrctTerm | IndexingTerm | RITerm | MRFTerm,
         dimension_penalties: Sequence[Array | lsl.Value],

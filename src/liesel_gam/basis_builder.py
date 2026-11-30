@@ -1570,7 +1570,7 @@ class BasisBuilder:
         .. _grammar: https://matthewwardrop.github.io/formulaic/latest/guides/grammar/
         """
         _validate_formula(formula)
-        parsed_formula = fo.Formula(formula)
+        parsed_formula = fo.Formula.from_spec(formula)
         if not isinstance(parsed_formula, fo.SimpleFormula):
             raise ValueError("Structured formulas are not supported.")
 
