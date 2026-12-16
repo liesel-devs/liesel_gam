@@ -1,0 +1,30 @@
+{
+  "title": "Liesel-GAM",
+  "upload_type": "software",
+  "description": "<p>Liesel-GAM provides a formula interface for fitting Bayesian generalized additive models in Liesel, including models for location, scale and shape.</p><p>Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project number 443179956.</p>",
+  "creators": [
+    {
+      "name": "Brachem, Johannes"
+    },
+    {
+      "name": "Callegher, Gianmarco"
+    },
+    {
+      "name": "Wiemann, Paul"
+    }
+  ],
+  "license": "gpl-3.0-or-later",
+  "keywords": [
+    "generalized additive models",
+    "Bayesian inference",
+    "distributional regression"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2209.10975",
+      "scheme": "doi",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
